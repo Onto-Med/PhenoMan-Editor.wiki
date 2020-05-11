@@ -18,6 +18,7 @@ The PhenoMan is based on the [Core Ontology of Phenotypes (COP)](https://github.
 </table>
 
 `AbstractPhenotype` and `RestrictedPhenotype` are subclasses of `Phenotype`, which is a subclass of `Entity`.
+
 The Classes `AbstractSinglePhenotype`, `AbstractCalculationPhenotype`, `RestrictedSinglePhenotype` and `RestrictedCalculationPhenotype` are not instantiatable. There are additional subclasses `AbstractSingleDecimalPhenotype`, `AbstractSingleDatePhenotype` and `AbstractSingleBooleanPhenotype`, respectively.
 
 ## Phenotype Class Attributes
